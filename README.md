@@ -4,92 +4,48 @@ Fuel independent intelligence.
 
 The machinery behind the imagination.
 
-Resonance Machine is a shared funding umbrella for independent research. It pays for the machinery that unusual ideas need: computing power, servers, storage, hardware and experimental prototypes.
+Resonance Machine is an independent research and funding umbrella.
 
-What support funds
+Flagship project / 001: NULL RADIO
 
-compute: CPU and GPU time for inference and experiments
+Broadcasting from realities that do not exist.
 
-cloud servers for research services
+An experimental radio station in development, inhabited by synthetic personalities, autonomous fictional entities, imaginary commercials, electronic soundscapes and stories from alternative realities.
 
-storage for datasets, models and archives
+A new kind of radio. A new kind of fiction. An entirely new frequency.
 
-hardware: sensors, audio equipment and computing devices
+Status: in development.
 
-experimental prototypes
+Ecosystem
 
-long-term experimentation
+RESONANCE MACHINE: research and funding umbrella
 
-Radio-specific operating costs, such as broadcasting itself, are funded separately and are not part of Resonance Machine.
+NULL RADIO: flagship, in development
 
-Research areas
+NULL VOICE BANK: vocal intelligence (enables NULL RADIO)
 
-independent AI: open models, inference and evaluation outside large laboratories
+NULL INNERLOG: autonomous fiction (enables NULL RADIO)
 
-synthetic voices: consent-first voice design for fiction and experimental broadcasting
+VOICE DEPOSIT: independent voice research and product direction
 
-computational art: generative systems as instruments, not replacements for artists
+EMBODIED SYSTEMS: long-term research
 
-experimental media: new formats for radio, sound and storytelling
+Funding
 
-embodied systems: machines that sense the physical world carefully and privately
+Every project shares one research infrastructure: compute (CPU and GPU), cloud servers, storage, hardware and experimental prototypes. Every funding source is accounted for separately.
 
-Research examples
+Fund the frequency: https://www.patreon.com/c/resonancemachine/membership
 
-NULL RADIO: an experimental English-language radio project exploring synthetic voices, original fiction and computational storytelling.
+Ethics
 
-NULL VOICE BANK: research into consent-first synthetic voices, where every voice has a documented origin and permitted use.
+Consent before capability. Every voice is used only with its owner's explicit consent. Synthetic voices and AI-generated media are disclosed.
 
-Embodied presence sensing: the original Resonance Machine question. Can a machine learn presence without watching a person? Prototype V1 explores whether inexpensive, privacy-conscious sensors, synchronized over time, can represent presence, movement and rhythm without cameras.
-
-These are research directions, not finished products.
-
-Ethics and privacy
-
-Core principles include:
-
-voluntary participation and informed consent
-
-no voice is cloned or used without the explicit consent of its owner
-
-synthetic voices and AI-generated media are disclosed as such
-
-local processing whenever possible
-
-encrypted research datasets and minimal storage of raw data
-
-transparent deletion policies
-
-no hidden deployment
-
-no surveillance applications
-
-A capable machine must be designed with consent before capability.
-
-Roadmap
-
-Establish shared computing and storage for independent experiments.
-
-Acquire hardware for prototypes: sensing equipment, audio equipment and test devices.
-
-Run the first funded research lines: consent-first synthetic voices, experimental media and fiction, embodied presence sensing.
-
-Share tools, methods and infrastructure between projects instead of duplicating them.
-
-Publish findings, limitations and an honest account of how support was spent.
-
-Live research site
+Live site
 
 https://resonance-machine.pages.dev
 
-The live site contains the full statement, research areas, ethics principles, roadmap, what support funds, and project contact information.
-
-Support the research
-
-Patreon: https://www.patreon.com/c/resonancemachine/membership
-
 Repository
 
-This repository hosts the public site for Resonance Machine.
+This repository hosts the public site for Resonance Machine. Claims about capability are hypotheses until supported by repeatable experiments.
 
-The project is experimental and research-oriented. Claims about capability are treated as hypotheses until supported by repeatable experiments.
+RESONANCE MACHINE builds the instruments. NULL RADIO brings them to life.
