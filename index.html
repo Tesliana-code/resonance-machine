@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Resonance Machine — Fuel Independent Intelligence</title>
 <link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml">
-<meta name="description" content="Resonance Machine is a shared funding umbrella for independent research: compute, cloud servers, storage, hardware and experimental prototypes for independent AI, synthetic voices, computational art, experimental media and embodied systems.">
+<meta name="description" content="Resonance Machine is an independent research and funding umbrella. Its flagship project, NULL RADIO, is an experimental radio station in development.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -280,6 +280,67 @@
 
   :focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   @media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+
+  /* ================= BUTTON CONTRAST ================= */
+  /* dark text on accent: 5.25:1 (AA); was white 3.8:1 */
+  .btn.primary, .btn.primary:hover{ color:var(--bg); }
+
+  /* ================= FLAGSHIP ================= */
+  .flagship .sec-head h2{ font-size:clamp(44px,7vw,72px); line-height:1.02; letter-spacing:-0.03em; }
+  .flag-tagline{ margin:0 0 28px; font-size:clamp(18px,2.4vw,22px); font-style:italic; color:var(--text); line-height:1.45; }
+  .flagship .pill{ margin-bottom:28px; }
+  .flag-cta{ margin-top:40px; padding:32px; background:var(--surface-2); border-color:rgba(61,127,243,0.45); }
+  .flag-cta h3{ font-size:24px; color:#fff; letter-spacing:-0.02em; margin-bottom:10px; }
+  .flag-cta .btn{ margin-top:22px; }
+  .statement{ font-size:clamp(22px,3.2vw,32px); line-height:1.3; color:#fff; letter-spacing:-0.02em; }
+  .container-diagram{ max-width:960px; margin:0 auto; padding:0 24px; }
+
+  /* ================= ECOSYSTEM DIAGRAM ================= */
+  .eco{ margin:0; }
+  .eco ul{ list-style:none; margin:0; padding:0; }
+  .eco-node{
+    display:block;
+    border:1px solid var(--border-strong);
+    border-radius:var(--radius-md);
+    background:var(--surface);
+    padding:16px 18px;
+  }
+  .eco-name{ display:block; font-family:"Roboto Mono", monospace; font-size:12.5px; font-weight:500; letter-spacing:0.06em; color:var(--text); }
+  .eco-role{ display:block; margin-top:6px; font-size:13.5px; color:var(--text-muted); line-height:1.5; }
+  .eco-root{ max-width:340px; margin:0 auto; text-align:center; }
+  .eco-primary{ padding:28px; background:var(--surface-2); border-color:var(--accent); }
+  .eco-primary .eco-name{ font-family:"Inter", sans-serif; font-size:clamp(26px,3.4vw,34px); font-weight:600; letter-spacing:-0.02em; color:#fff; }
+  .eco-primary .eco-role{ font-size:15px; color:var(--text); font-style:italic; }
+  .eco-tag{ display:block; margin-bottom:12px; font-family:"Roboto Mono", monospace; font-size:11.5px; letter-spacing:0.06em; color:var(--accent-hover); }
+  .eco-primary .btn{ margin-top:20px; }
+  .eco-group{ display:block; margin-bottom:12px; font-family:"Roboto Mono", monospace; font-size:11.5px; letter-spacing:0.06em; color:var(--text-muted); text-align:center; }
+  .eco li{ position:relative; }
+
+  /* desktop: top-down tree */
+  @media (min-width:761px){
+    .eco .eco-branches{ display:grid; grid-template-columns:2fr 1fr; gap:24px; margin-top:56px; position:relative; }
+    .eco .eco-branches::before{ content:""; position:absolute; top:-56px; left:50%; width:1px; height:28px; background:var(--border-strong); }
+    .eco .eco-branches::after{ content:""; position:absolute; top:-28px; left:calc((100% - 24px) / 3); width:calc((100% - 24px) / 2 + 24px); height:1px; background:var(--border-strong); }
+    .eco .eco-branches > li::before{ content:""; position:absolute; top:-28px; left:50%; width:1px; height:28px; background:var(--border-strong); }
+    .eco .eco-branches > li.eco-flag::before{ background:var(--accent); }
+    .eco .eco-children{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:40px; position:relative; }
+    .eco .eco-children::before{ content:""; position:absolute; top:-40px; left:50%; width:1px; height:20px; background:var(--border-strong); }
+    .eco .eco-children::after{ content:""; position:absolute; top:-20px; left:calc((100% - 16px) / 4); width:calc((100% - 16px) / 2 + 16px); height:1px; background:var(--border-strong); }
+    .eco .eco-children > li::before{ content:""; position:absolute; top:-20px; left:50%; width:1px; height:20px; background:var(--border-strong); }
+    .eco .eco-col{ display:grid; gap:16px; }
+  }
+
+  /* mobile: indented rail */
+  @media (max-width:760px){
+    .eco .eco-branches, .eco .eco-children, .eco .eco-col{ margin:16px 0 0 14px; padding-left:18px; border-left:1px solid var(--border-strong); display:grid; gap:16px; }
+    .eco .eco-branches > li::before, .eco .eco-children > li::before, .eco .eco-col > li::before{
+      content:""; position:absolute; top:22px; left:-18px; width:14px; height:1px; background:var(--border-strong);
+    }
+    .eco .eco-branches > li.eco-flag::before{ background:var(--accent); }
+    .eco-root{ text-align:left; max-width:none; }
+    .eco-group{ text-align:left; margin-top:4px; }
+    .eco-primary{ padding:22px; }
+  }
 </style>
 </head>
 <body>
@@ -291,13 +352,13 @@
       Resonance Machine
     </a>
     <div class="nav-links">
-      <a href="#introduction">Introduction</a>
-      <a href="#research-question">Research Areas</a>
+      <a href="#introduction">NULL RADIO</a>
       <a href="#vision">Vision</a>
+      <a href="#research-question">Research</a>
       <a href="#prototype-v1">Embodied Systems</a>
       <a href="#privacy">Ethics</a>
       <a href="#milestones">Roadmap</a>
-      <a href="#funding">What Support Funds</a>
+      <a href="#funding">Funding</a>
       <a href="#contact">Contact</a>
     </div>
   </div>
@@ -305,159 +366,75 @@
 
 <header class="hero" id="top">
   <div class="container hero-content">
-    <span class="pill"><span class="dot"></span>Resonance Machine · An Independent Research Funding Umbrella</span>
+    <span class="pill"><span class="dot"></span>Resonance Machine · Independent Research &amp; Funding Umbrella</span>
     <h1>Fuel independent intelligence.</h1>
     <p class="quote">The machinery behind the imagination.</p>
     <div class="hero-actions">
-      <a class="btn primary large" href="#introduction">See what it funds</a>
+      <a class="btn primary large" href="#introduction">Discover NULL RADIO</a>
       <a class="btn ghost large" href="https://www.patreon.com/c/resonancemachine/membership" target="_blank" rel="noopener">Support the Research</a>
     </div>
   </div>
 </header>
 
-<section class="doc-section" id="introduction">
+<section class="doc-section flagship" id="introduction">
   <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">01</div><h2>Introduction</h2></div>
-    <p>Resonance Machine is a shared funding umbrella for independent research.</p>
-    <p>It pays for the machinery that unusual ideas need before anyone else will: computing power, servers, storage, hardware and experimental prototypes.</p>
-    <p>Most frontier work in artificial intelligence and synthetic media happens inside large laboratories, behind closed doors and commercial roadmaps.</p>
-    <p>We believe another approach is possible.</p>
-    <p>Small, independent teams can ask questions that institutions overlook, provided they have access to the tools.</p>
-    <p>Resonance Machine exists to provide those tools.</p>
-    <p>This is not a company.</p>
-    <p>It is not a product.</p>
-    <p>It is not an investment vehicle.</p>
-    <p>It is shared infrastructure for curiosity: modest, transparent and experimentally honest.</p>
-  </div>
-</section>
-
-<section class="doc-section" id="research-question">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">02</div><h2>Research Areas</h2></div>
-    <p>Support for Resonance Machine funds independent work across five connected areas:</p>
-    <div class="panel">
-      <ul class="plain">
-        <li>independent AI: open models, inference and evaluation outside large laboratories</li>
-        <li>synthetic voices: consent-first voice design for fiction and experimental broadcasting</li>
-        <li>computational art: generative systems as instruments, not replacements for artists</li>
-        <li>experimental media: new formats for radio, sound and storytelling</li>
-        <li>embodied systems: machines that sense the physical world carefully and privately</li>
-      </ul>
-    </div>
-    <p style="margin-top:20px;">Instead of asking:</p>
-    <blockquote><p>"What can a machine replace?"</p></blockquote>
-    <p>we ask:</p>
-    <blockquote><p>"What can a machine help us imagine?"</p></blockquote>
-  </div>
-</section>
-
-<section class="doc-section" id="vision">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">03</div><h2>Vision</h2></div>
-    <p>Every act of imagination now runs on machinery.</p>
+    <div class="sec-head"><div class="sec-idx mono">FLAGSHIP PROJECT / 001</div><h2>NULL RADIO</h2></div>
+    <p class="flag-tagline">Broadcasting from realities that do not exist.</p>
+    <span class="pill"><span class="dot"></span>Status: in development</span>
+    <p>An experimental radio station in development, inhabited by synthetic personalities, autonomous fictional entities, imaginary commercials, electronic soundscapes and stories from alternative realities.</p>
     <div class="rhythm-lines">
-      <p>Processors.</p>
-      <p>Graphics cards.</p>
-      <p>Servers.</p>
-      <p>Storage.</p>
-      <p>Sensors.</p>
-      <p>Microphones.</p>
-      <p>Soldered prototypes.</p>
-      <p>Long nights of experimentation.</p>
+      <p>A new kind of radio.</p>
+      <p>A new kind of fiction.</p>
+      <p>An entirely new frequency.</p>
     </div>
-    <p style="margin-top:20px;">Most of this machinery remains invisible behind finished work.</p>
-    <p>Independent researchers rarely have access to it.</p>
-    <p>Our goal is to pool support so that this machinery is shared across projects instead of rebuilt, or abandoned, by each one alone.</p>
-  </div>
-</section>
-
-<section class="doc-section" id="why-this-matters">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">04</div><h2>Why This Matters</h2></div>
-    <p>Access to computing power increasingly decides who is allowed to experiment.</p>
-    <p>When only large organisations can afford it, only their questions get asked.</p>
-    <p>We believe the future of intelligent systems should include independent voices: researchers and artists who publish their limitations as openly as their results.</p>
-    <p>Our working hypothesis is straightforward:</p>
-    <p>Many small, well-documented experiments on shared infrastructure can produce knowledge that no single closed laboratory would pursue.</p>
+    <div class="panel flag-cta">
+      <h3>Fund the frequency.</h3>
+      <p>Help us build the voices, machines and infrastructure behind NULL RADIO.</p>
+      <a class="btn primary large" href="https://www.patreon.com/c/resonancemachine/membership" target="_blank" rel="noopener">Support on Patreon</a>
+    </div>
   </div>
 </section>
 
 <section class="doc-section" id="the-idea">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">05</div><h2>Research Examples</h2></div>
-    <p>Resonance Machine is an umbrella, not a single project. Examples of research it is intended to support include:</p>
-    <div class="panel">
-      <ul class="plain">
-        <li>NULL RADIO: an experimental English-language radio project exploring synthetic voices, original fiction and computational storytelling</li>
-        <li>NULL VOICE BANK: research into consent-first synthetic voices, where every voice has a documented origin and permitted use</li>
-        <li>embodied presence sensing: the original Resonance Machine question, described below</li>
+  <div class="container-diagram">
+    <div class="sec-head"><div class="sec-idx mono">02</div><h2>Ecosystem</h2></div>
+    <figure class="eco" aria-label="Resonance Machine ecosystem">
+      <ul>
+        <li>
+          <div class="eco-node eco-root">
+            <span class="eco-name">RESONANCE MACHINE</span>
+            <span class="eco-role">Research &amp; funding umbrella</span>
+          </div>
+          <ul class="eco-branches">
+            <li class="eco-flag">
+              <div class="eco-node eco-primary">
+                <span class="eco-tag">FLAGSHIP · IN DEVELOPMENT</span>
+                <span class="eco-name">NULL RADIO</span>
+                <span class="eco-role">Broadcasting from realities that do not exist.</span>
+                <a class="btn primary" href="https://www.patreon.com/c/resonancemachine/membership" target="_blank" rel="noopener">Fund the frequency</a>
+              </div>
+              <ul class="eco-children">
+                <li><div class="eco-node"><span class="eco-name">NULL VOICE BANK</span><span class="eco-role">Vocal intelligence</span></div></li>
+                <li><div class="eco-node"><span class="eco-name">NULL INNERLOG</span><span class="eco-role">Autonomous fiction</span></div></li>
+              </ul>
+            </li>
+            <li class="eco-side">
+              <span class="eco-group">INDEPENDENT RESEARCH</span>
+              <ul class="eco-col">
+                <li><div class="eco-node"><span class="eco-name">VOICE DEPOSIT</span><span class="eco-role">Voice research &amp; product</span></div></li>
+                <li><div class="eco-node"><span class="eco-name">EMBODIED SYSTEMS</span><span class="eco-role">Long-term research</span></div></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
       </ul>
-    </div>
-    <p style="margin-top:20px;">These are research directions, not finished products.</p>
-    <p>Each one starts with inexpensive tools, modest objectives and questions that can be tested.</p>
-  </div>
-</section>
-
-<section class="doc-section" id="resonance">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">06</div><h2>Resonance</h2></div>
-    <p>We use the word <em>resonance</em> deliberately.</p>
-    <p>Isolated projects compete for scarce resources.</p>
-    <p>Shared infrastructure lets them reinforce one another.</p>
-    <p>A voice experiment informs a radio format.</p>
-    <p>A sensing prototype informs a piece of computational art.</p>
-    <p>Neither can be fully understood in isolation.</p>
-    <p>The machine we are building is the shared foundation that lets these ideas vibrate together.</p>
-  </div>
-</section>
-
-<section class="doc-section" id="prototype-v1">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">07</div><h2>Embodied Systems: Prototype V1</h2></div>
-    <p>The first research line under the umbrella asks a simple question:</p>
-    <blockquote><p>Can a machine learn presence without watching a person?</p></blockquote>
-    <p>It explores whether inexpensive, privacy-conscious sensors, synchronized over time, can represent presence, movement and rhythm without cameras.</p>
-    <p>The first prototype is intentionally modest. Its planned objectives are:</p>
-    <div class="panel">
-      <ul class="plain">
-        <li>distinguish an empty room from an occupied room</li>
-        <li>distinguish stillness from movement</li>
-        <li>identify several body postures</li>
-        <li>recognize repeated walking patterns</li>
-        <li>study long-term changes in environmental rhythm</li>
-      </ul>
-    </div>
-    <p style="margin-top:20px;">The purpose is not perfect recognition.</p>
-    <p>Claims about sensing capability remain hypotheses until supported by repeatable experiments.</p>
-  </div>
-</section>
-
-<section class="doc-section" id="privacy">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">08</div><h2>Ethics and Privacy</h2></div>
-    <p>Ethics is a design constraint, not an afterthought.</p>
-    <p>It applies to every project under the umbrella.</p>
-    <p>Our principles are:</p>
-    <div class="panel">
-      <ul class="plain">
-        <li>voluntary participation and informed consent</li>
-        <li>no voice is cloned or used without the explicit consent of its owner</li>
-        <li>synthetic voices and AI-generated media are disclosed as such</li>
-        <li>local processing whenever possible</li>
-        <li>encrypted research datasets and minimal storage of raw data</li>
-        <li>transparent deletion policies</li>
-        <li>no hidden deployment</li>
-        <li>no surveillance applications</li>
-      </ul>
-    </div>
-    <p style="margin-top:20px;">We believe:</p>
-    <blockquote><p>A capable machine must be designed with consent before capability.</p></blockquote>
+    </figure>
   </div>
 </section>
 
 <section class="doc-section" id="research-philosophy">
   <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">09</div><h2>Research Philosophy</h2></div>
+    <div class="sec-head"><div class="sec-idx mono">03</div><h2>Research Philosophy</h2></div>
     <p>Intelligence is a medium. Technology is an instrument. Independence is a prerequisite.</p>
     <p>We build systems that expand the boundaries of scientific inquiry, artistic expression and human perception.</p>
     <p>We engineer for autonomy, experiment without dogma and document without compromise.</p>
@@ -466,36 +443,95 @@
   </div>
 </section>
 
+<section class="doc-section" id="vision">
+  <div class="container-narrow">
+    <div class="sec-head"><div class="sec-idx mono">04</div><h2>Vision</h2></div>
+    <p class="statement">Imagination runs on machinery.</p>
+    <div class="rhythm-lines" style="margin-top:20px;">
+      <p>Processors.</p>
+      <p>Servers.</p>
+      <p>Storage.</p>
+      <p>Sensors.</p>
+      <p>Microphones.</p>
+      <p>Prototypes.</p>
+    </div>
+    <div id="why-this-matters" style="margin-top:40px;">
+      <p>Access to compute decides who gets to experiment.</p>
+      <p>We share it.</p>
+    </div>
+    <div id="resonance">
+      <blockquote><p>One infrastructure. Many projects. Each one strengthens the next.</p></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="doc-section" id="research-question">
+  <div class="container-narrow">
+    <div class="sec-head"><div class="sec-idx mono">05</div><h2>Research</h2></div>
+    <div class="panel">
+      <ul class="plain">
+        <li>Independent AI</li>
+        <li>Synthetic voices</li>
+        <li>Computational art</li>
+        <li>Experimental media</li>
+        <li>Embodied systems</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="doc-section" id="prototype-v1">
+  <div class="container-narrow">
+    <div class="sec-head"><div class="sec-idx mono">06</div><h2>Embodied Systems</h2></div>
+    <p>Long-term research.</p>
+    <blockquote><p>Can a machine learn presence without watching a person?</p></blockquote>
+    <p>Prototype V1, planned: occupancy, movement, posture, rhythm.</p>
+    <p>Every claim stays a hypothesis until repeatable experiments confirm it.</p>
+  </div>
+</section>
+
+<section class="doc-section" id="privacy">
+  <div class="container-narrow">
+    <div class="sec-head"><div class="sec-idx mono">07</div><h2>Ethics</h2></div>
+    <div class="panel">
+      <ul class="plain">
+        <li>Voluntary participation and informed consent</li>
+        <li>Every voice used only with its owner's explicit consent</li>
+        <li>Synthetic voices and AI-generated media disclosed</li>
+        <li>Local processing wherever possible</li>
+        <li>Minimal, encrypted research data</li>
+        <li>Transparent deletion</li>
+        <li>Open deployment, never hidden</li>
+        <li>Built for people, never for surveillance</li>
+      </ul>
+    </div>
+    <blockquote><p>Consent before capability.</p></blockquote>
+  </div>
+</section>
+
 <section class="doc-section" id="milestones">
   <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">10</div><h2>Roadmap</h2></div>
+    <div class="sec-head"><div class="sec-idx mono">08</div><h2>Roadmap</h2></div>
     <div class="panel">
       <div class="phase">
         <div class="p-idx">Phase 1</div>
-        <div class="p-body"><p>Establish shared computing and storage for independent experiments.</p></div>
+        <div class="p-body"><p>Shared compute and storage.</p></div>
       </div>
       <div class="phase">
         <div class="p-idx">Phase 2</div>
-        <div class="p-body"><p>Acquire hardware for prototypes: sensing equipment, audio equipment and test devices.</p></div>
+        <div class="p-body"><p>Hardware for prototypes.</p></div>
       </div>
       <div class="phase">
         <div class="p-idx">Phase 3</div>
-        <div class="p-body">
-          <p>Run the first funded research lines:</p>
-          <ul>
-            <li>consent-first synthetic voices</li>
-            <li>experimental media and fiction</li>
-            <li>embodied presence sensing</li>
-          </ul>
-        </div>
+        <div class="p-body"><p>NULL RADIO: voices, fiction, sound.</p></div>
       </div>
       <div class="phase">
         <div class="p-idx">Phase 4</div>
-        <div class="p-body"><p>Share tools, methods and infrastructure between projects instead of duplicating them.</p></div>
+        <div class="p-body"><p>Shared tools across every project.</p></div>
       </div>
       <div class="phase">
         <div class="p-idx">Phase 5</div>
-        <div class="p-body"><p>Publish findings, limitations and an honest account of how support was spent.</p></div>
+        <div class="p-body"><p>Published findings, limitations and spending.</p></div>
       </div>
     </div>
   </div>
@@ -503,33 +539,32 @@
 
 <section class="doc-section" id="funding">
   <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">11</div><h2>What Support Funds</h2></div>
-    <p>Support for Resonance Machine is intended for:</p>
+    <div class="sec-head"><div class="sec-idx mono">09</div><h2>Funding</h2></div>
     <div class="panel">
       <ul class="plain">
-        <li>compute: CPU and GPU time for inference and experiments</li>
-        <li>cloud servers for research services</li>
-        <li>storage for datasets, models and archives</li>
-        <li>hardware: sensors, audio equipment and computing devices</li>
-        <li>experimental prototypes</li>
-        <li>long-term experimentation</li>
+        <li>Compute: CPU and GPU</li>
+        <li>Cloud servers</li>
+        <li>Storage</li>
+        <li>Hardware</li>
+        <li>Experimental prototypes</li>
       </ul>
     </div>
-    <p style="margin-top:20px;">Radio-specific operating costs, such as broadcasting itself, are funded separately and are not part of Resonance Machine.</p>
-    <p>Our immediate objective is not to build a company.</p>
-    <p>It is to keep independent research running.</p>
+    <p style="margin-top:20px;">Every project shares one research infrastructure.</p>
+    <p>Every funding source is accounted for separately.</p>
+    <div id="why-support">
+      <blockquote><p>Independent research needs instruments. Your support builds them.</p></blockquote>
+    </div>
   </div>
 </section>
 
 <section class="doc-section" id="contact">
   <div class="container-narrow">
     <div class="sec-head">
-      <div class="sec-idx mono">12</div>
-      <h2>Contact the Project</h2>
+      <div class="sec-idx mono">10</div>
+      <h2>Contact</h2>
     </div>
 
-    <p>Interested in supporting, collaborating on, or discussing independent research?</p>
-    <p>Send a message directly to the Resonance Machine project.</p>
+    <p>Collaborate. Support. Ask.</p>
 
     <form
       id="contact-form"
@@ -597,23 +632,11 @@
   </div>
 </section>
 
-<section class="doc-section" id="why-support">
-  <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">13</div><h2>Why Support This Project?</h2></div>
-    <p>Fundamental research should not be limited to billion-dollar laboratories.</p>
-    <p>Important ideas can emerge from small independent teams willing to ask unusual questions.</p>
-    <p>Your support keeps the machinery running for all of them.</p>
-  </div>
-</section>
-
 <section class="doc-section" id="closing">
   <div class="container-narrow">
-    <div class="sec-head"><div class="sec-idx mono">14</div><h2>Closing</h2></div>
-    <p>Humanity has already given machines its books.</p>
-    <p>Its images.</p>
-    <p>Its language.</p>
-    <p>The next step may not be giving machines more information.</p>
-    <p>It may be giving independent people the means to use them carefully, ethically and imaginatively.</p>
+    <div class="sec-head"><div class="sec-idx mono">11</div></div>
+    <p class="statement">RESONANCE MACHINE builds the instruments.</p>
+    <p class="statement">NULL RADIO brings them to life.</p>
   </div>
 </section>
 
@@ -629,8 +652,8 @@
     <div class="footer-col">
       <h4>Document</h4>
       <ul>
-        <li><a href="#introduction">Introduction</a></li>
-        <li><a href="#research-question">Research Areas</a></li>
+        <li><a href="#introduction">NULL RADIO</a></li>
+        <li><a href="#research-question">Research</a></li>
         <li><a href="#prototype-v1">Embodied Systems</a></li>
         <li><a href="#milestones">Roadmap</a></li>
       </ul>
@@ -638,8 +661,8 @@
     <div class="footer-col">
       <h4>Connect</h4>
       <ul>
-        <li><a href="#contact">Contact the Project</a></li>
-        <li><a href="#funding">What Support Funds</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#funding">Funding</a></li>
       </ul>
     </div>
   </div>
