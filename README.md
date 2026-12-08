@@ -1,46 +1,62 @@
 Resonance Machine
 
-A privacy-first research project in embodied AI.
+Fuel independent intelligence.
 
-Can a machine learn presence without watching a person?
+The machinery behind the imagination.
 
-Resonance Machine explores whether inexpensive, privacy-conscious sensors can produce a meaningful representation of presence, movement, rhythm, and the interaction between a person and physical space.
+Resonance Machine is a shared funding umbrella for independent research. It pays for the machinery that unusual ideas need: computing power, servers, storage, hardware and experimental prototypes.
 
-The project starts from a simple research question:
+What support funds
 
-Can an artificial system learn the continuity of physical presence without relying on conventional visual surveillance?
+compute: CPU and GPU time for inference and experiments
 
-Rather than asking who is this person?, the project asks how the physical environment changes because someone is present, and whether multiple weak signals can form a useful representation when synchronized over time.
+cloud servers for research services
 
-Research direction
+storage for datasets, models and archives
 
-Prototype V1 is intentionally modest. The initial experiments aim to study whether multimodal sensing can reliably distinguish:
+hardware: sensors, audio equipment and computing devices
 
-an empty room from an occupied room
+experimental prototypes
 
-stillness from movement
+long-term experimentation
 
-several body postures
+Radio-specific operating costs, such as broadcasting itself, are funded separately and are not part of Resonance Machine.
 
-repeated walking patterns
+Research areas
 
-longer-term changes in environmental rhythm
+independent AI: open models, inference and evaluation outside large laboratories
 
-The goal is not perfect recognition. The goal is to test whether synchronized multimodal sensing can produce stable representations that no single sensor provides on its own.
+synthetic voices: consent-first voice design for fiction and experimental broadcasting
 
-Privacy as a design constraint
+computational art: generative systems as instruments, not replacements for artists
 
-Resonance Machine is designed around consent and data minimization from the beginning.
+experimental media: new formats for radio, sound and storytelling
+
+embodied systems: machines that sense the physical world carefully and privately
+
+Research examples
+
+NULL RADIO: an experimental English-language radio project exploring synthetic voices, original fiction and computational storytelling.
+
+NULL VOICE BANK: research into consent-first synthetic voices, where every voice has a documented origin and permitted use.
+
+Embodied presence sensing: the original Resonance Machine question. Can a machine learn presence without watching a person? Prototype V1 explores whether inexpensive, privacy-conscious sensors, synchronized over time, can represent presence, movement and rhythm without cameras.
+
+These are research directions, not finished products.
+
+Ethics and privacy
 
 Core principles include:
 
 voluntary participation and informed consent
 
+no voice is cloned or used without the explicit consent of its owner
+
+synthetic voices and AI-generated media are disclosed as such
+
 local processing whenever possible
 
-minimal storage of raw signals
-
-encrypted research datasets
+encrypted research datasets and minimal storage of raw data
 
 transparent deletion policies
 
@@ -48,34 +64,32 @@ no hidden deployment
 
 no surveillance applications
 
-A system capable of sensing presence should be designed with consent before capability.
+A capable machine must be designed with consent before capability.
 
-Research roadmap
+Roadmap
 
-Build the first synchronized multimodal sensing prototype.
+Establish shared computing and storage for independent experiments.
 
-Collect a carefully controlled volunteer dataset.
+Acquire hardware for prototypes: sensing equipment, audio equipment and test devices.
 
-Develop baseline models for presence, movement, posture, and repeated behavioral rhythms.
+Run the first funded research lines: consent-first synthetic voices, experimental media and fiction, embodied presence sensing.
 
-Explore stable high-dimensional representations of person-space interaction over time.
+Share tools, methods and infrastructure between projects instead of duplicating them.
 
-Publish findings, limitations, and future research directions.
+Publish findings, limitations and an honest account of how support was spent.
 
 Live research site
 
 https://resonance-machine.pages.dev
 
-The live site contains the full research statement, prototype goals, privacy principles, milestones, funding rationale, and project contact information.
+The live site contains the full statement, research areas, ethics principles, roadmap, what support funds, and project contact information.
 
 Support the research
-
-Initial funding is intended for sensing hardware, prototype construction, calibration, data acquisition, local computing infrastructure, and long-term experimentation.
 
 Patreon: https://www.patreon.com/c/resonancemachine/membership
 
 Repository
 
-This repository hosts the public research site for Resonance Machine.
+This repository hosts the public site for Resonance Machine.
 
-The project is experimental and research-oriented. Claims about sensing capability are treated as hypotheses until supported by repeatable experiments.
+The project is experimental and research-oriented. Claims about capability are treated as hypotheses until supported by repeatable experiments.
